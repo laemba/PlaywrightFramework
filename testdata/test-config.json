@@ -1,0 +1,26 @@
+{
+  "environments": {
+    "dev": {
+      "dataFile": "datadrive.json",
+      "description": "Development environment test data"
+    },
+    "qa": {
+      "dataFile": "datadrive2.json", 
+      "description": "QA environment test data"
+    },
+    "staging": {
+      "dataFile": "datadrive.json",
+      "description": "Staging environment test data"
+    },
+    "prod": {
+      "dataFile": "datadrive2.json",
+      "description": "Production environment test data"
+    }
+  },
+  "defaultEnvironment": "dev",
+  "testSuites": {
+    "smoke": ["tc1"],
+    "regression": ["tc1", "tc2", "tc3"],
+    "sanity": ["tc1", "tc2"]
+  }
+}

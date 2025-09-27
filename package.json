@@ -1,0 +1,23 @@
+{
+  "name": "testdemo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test:dev": "cross-env NODE_ENV=dev npx playwright test tests/example.spec.ts --project=chromium --config=playwright.config.dev.ts",
+    "test:qa": "cross-env NODE_ENV=qa npx playwright test tests/example.spec.ts --project=chromium --config=playwright.config.dev.ts",
+    "test:noenv": "npx playwright test tests/example.spec.ts --project=chromium --config=playwright.config.dev.ts",
+    "test:prod": "cross-env NODE_ENV=prod npx playwright test tests/example.spec.ts --project=chromium --config=playwright.config.dev.ts",
+    "testreport": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.5.2"
+  },
+  "dependencies": {
+    "cross-env": "^10.0.0"
+  }
+}

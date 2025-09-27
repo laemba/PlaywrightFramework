@@ -1,0 +1,29 @@
+{
+    "tc1": {
+    "title": "buy some cheese",
+    "firstName": "chand",
+    "lastName": "reddy",
+    "age": 30,
+    "salary": 10000,
+    "department": "IT",
+    "city": "Hyderabad"
+  },
+  "tc2": {
+    "title": "feed the cat",
+    "firstName": "cha22ndu",
+    "lastName": "redd22y",
+    "age": 32,
+    "salary": 110000,
+    "department": "I11T",
+    "city": "Hyderab111ad"
+  },
+  "tc3": {
+    "title": "book a doctors appointment",
+    "firstName": "cha1ndu",
+    "lastName": "re1ddy",
+    "age": 31,
+    "salary": 10001,
+    "department": "I1T",
+    "city": "Hydera11bad"
+  }
+}
